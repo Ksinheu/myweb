@@ -1,0 +1,12 @@
+ul li{
+    list-style: none;
+    display: inline-block;
+    padding-top: 5px;
+    margin: 5px;
+    font-size: 13px;
+}
+ul li a{
+    color: white;
+    text-decoration: none;
+    
+}
